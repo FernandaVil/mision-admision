@@ -196,8 +196,22 @@
       </li>`;
   }
 
-  // Guías disponibles (las de las clases 2 a 6 solo existen si se cargó su archivo)
-  const guias = () => [GUIA, MA.GuiaClase2, MA.GuiaClase3, MA.GuiaClase4, MA.GuiaClase6, MA.GuiaClase7].filter(Boolean);
+  // Guías disponibles (las de las clases 2 a 8 solo existen si se cargó su archivo)
+  const guias = () => [GUIA, MA.GuiaClase2, MA.GuiaClase3, MA.GuiaClase4, MA.GuiaClase6, MA.GuiaClase7, MA.GuiaClase8].filter(Boolean);
+
+  // Lo que el tutor estudia antes de la clase, cuando el tema no lo recuerda (desde la clase 8, química)
+  function estudioHtml(e) {
+    return `
+      <section class="tarjeta guia-estudio" aria-labelledby="guia-estudio-titulo">
+        <h2 id="guia-estudio-titulo">${e.titulo}</h2>
+        <p class="texto-2">${e.entrada}</p>
+        ${e.temas.map(([t, ps]) => `
+          <details class="guia-diapos guia-tema">
+            <summary>${icono('chevD', 'chev')}${t}</summary>
+            <div class="guia-tema-cuerpo">${ps.map(p => `<p>${p}</p>`).join('')}</div>
+          </details>`).join('')}
+      </section>`;
+  }
 
   function montarGuia(cont) {
     const lista = guias();
@@ -227,6 +241,7 @@
           <ol class="guia-objetivos">${guia.objetivos.map(t => `<li>${t}</li>`).join('')}</ol>
         </section>
       </div>
+      ${guia.estudiar ? estudioHtml(guia.estudiar) : ''}
       <section class="tarjeta guia-minimo">
         <h2>Lo mínimo antes de cualquier ejercicio</h2>
         <p class="texto-2">Son las cinco ideas de las diapositivas. Si alguna no le queda clara, vuelve a ella antes de seguir.</p>

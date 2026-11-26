@@ -109,3 +109,11 @@
 }
 .guia-clases { align-self: start; justify-self: start; }
 .guia-minimo ul { margin: 0; display: grid; gap: 8px; }
+
+/* ---------- Para estudiar antes de la clase ---------- */
+.guia-estudio > .texto-2 { margin-bottom: 12px; }
+.guia-tema { border-top: 1px solid var(--borde); padding: 10px 0; }
+.guia-tema:last-child { padding-bottom: 0; }
+.guia-tema-cuerpo { display: grid; gap: 8px; padding: 10px 0 4px 24px; }
+.guia-tema-cuerpo p { margin: 0; line-height: 1.55; }
+@media print { .guia-tema-cuerpo { display: grid; } }

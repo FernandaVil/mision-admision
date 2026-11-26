@@ -83,26 +83,26 @@
     },
     {
       id: 'm7', num: '07',
-      titulo: 'Estequiometría: soluciones y reacciones',
-      resumen: 'Cuánto hay de cada cosa: la concentración de una solución, el mol y las proporciones de una reacción química, con preguntas como las del ICFES.',
-      disponible: false,
+      titulo: 'Estequiometría I: soluciones y el mol',
+      resumen: 'Qué es una mezcla, qué tan concentrada está una solución, cuánto se puede disolver y cómo se cuentan las partículas pesándolas, con una mesa de mezclas y preguntas como las del ICFES.',
+      disponible: true,
       temario: [
-        'Soluto, solvente y concentración: tantos mL en tantos mL',
-        'Leer tablas y gráficas de solubilidad',
-        'El mol: gramos ÷ masa molar',
-        'La reacción química: balanceo por tanteo, conservación de la masa y el reactivo límite'
+        'Sustancias puras y mezclas: homogéneas y heterogéneas',
+        'Soluto, solvente y concentración: % m/m y % v/v, servir y diluir',
+        'Solubilidad: leer tablas y gráficas, y qué se cambia y qué se mide en un experimento',
+        'El mol: gramos ÷ masa molar'
       ]
     },
     {
       id: 'm8', num: '08',
-      titulo: 'Física mecánica IV: fricción y energía',
-      resumen: 'La fricción con su coeficiente, el trabajo, la energía cinética y la potencial, y la potencia.',
+      titulo: 'Estequiometría II: la reacción química',
+      resumen: 'Leer una ecuación química, balancearla, las proporciones entre lo que reacciona y lo que se produce, y el reactivo límite, con preguntas como las del ICFES.',
       disponible: false,
       temario: [
-        'Fricción con coeficiente: cuánto frena una superficie',
-        'Trabajo, energía cinética y energía potencial',
-        'La energía se conserva: la rapidez al final de una caída o de una rampa',
-        'Potencia y resortes'
+        'Leer una ecuación: reactivos, productos, y el número de adelante frente al de abajo',
+        'La masa se conserva: balancear por tanteo',
+        'Proporciones entre moles: la receta de la reacción',
+        'El reactivo límite: el que se acaba primero'
       ]
     },
     {

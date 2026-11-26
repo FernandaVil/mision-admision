@@ -1,0 +1,112 @@
+/* =====================================================================
+   Módulo 7 · dibujos de las soluciones (m7-), la mesa de mezclas (mz-)
+   y diapositivas de la clase 8. Reutiliza los dibujos del módulo 5
+   (m5-fig, m5-flecha, m5-graf), los instrumentos del radar
+   (rp-instrumento) y las piezas de siempre (banco, bitácora, mensajes,
+   pregunta para predecir, recuadro de cálculo).
+   Colores: ámbar es el soluto (más intenso, más concentrada; lo que no
+   se disuelve queda ámbar en el fondo), azul es el agua y violeta, un
+   mol (un paquete de partículas).
+   ===================================================================== */
+.m7-seccion > .banco { margin: 8px 0 18px; }
+.m7-seccion .pasos-concepto .mt-bloque { margin: 10px 0 0; font-size: 1.05rem; justify-content: flex-start; }
+.m7-pal { font-family: var(--f-texto); font-style: normal; color: inherit; }
+.m7-errores { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
+
+/* ---------- Dibujos ---------- */
+.m7-vidrio { fill: none; stroke: var(--texto-2); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.m7-agua { fill: var(--primario-suave); }
+.m7-tinte { fill: var(--ambar); }
+.m7-fondo { fill: var(--superficie); stroke: var(--ambar); stroke-width: 1.5; stroke-linejoin: round; }
+.m7-grano { fill: var(--ambar); }
+.m7-marca { fill: none; stroke: var(--texto-3); stroke-width: 1.25; }
+.m7-plato { fill: var(--superficie-3); stroke: var(--texto-3); stroke-width: 1.25; }
+.m7-rotulo { fill: var(--texto-2); font-family: var(--f-mono); font-size: 12px; }
+.m7-rotulo-letra { font-size: 15px; font-weight: 600; }
+.m7-caja { fill: var(--superficie); stroke: var(--borde-fuerte); stroke-width: 1.5; }
+.m7-at { stroke-width: 1.5; }
+.m7-at-a { fill: var(--primario-suave); stroke: var(--primario); }
+.m7-at-b { fill: var(--superficie-3); stroke: var(--texto-3); }
+.m7-at-c { fill: var(--violeta-suave); stroke: var(--violeta); }
+.m7-paquete rect { fill: var(--violeta-suave); stroke: var(--violeta); stroke-width: 1.5; }
+.m7-paquete text { fill: var(--violeta); font-family: var(--f-mono); font-size: 13px; font-weight: 600; }
+.m7-paquete .m7-paquete-mol { fill: var(--texto-3); font-weight: 400; font-size: 12px; }
+.m7-g-guia { fill: none; stroke: var(--borde); stroke-width: 1; }
+.m7-g-nitrato { fill: none; stroke: var(--ambar); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.m7-g-sal { fill: none; stroke: var(--primario); stroke-width: 3; stroke-dasharray: 7 5; stroke-linecap: round; }
+.m7-g-rot { fill: var(--primario); font-family: var(--f-mono); font-size: 12px; font-weight: 600; }
+.m7-g-rot-nitrato { fill: var(--ambar); }
+.m7-monton { fill: var(--superficie-3); stroke: var(--texto-3); stroke-width: 1.5; }
+.m7-balanza { fill: var(--superficie-2); stroke: var(--texto-3); stroke-width: 1.5; }
+.m7-pantalla { fill: var(--superficie); stroke: var(--borde-fuerte); stroke-width: 1.5; }
+.m7-lectura { fill: var(--texto); font-family: var(--f-mono); font-size: 20px; font-weight: 600; }
+.m7-termo { fill: var(--superficie); stroke: var(--texto-3); stroke-width: 1.5; }
+.m7-termo-nivel { fill: var(--texto-2); }
+.m7-tabla-ej { width: auto; }
+.m7-tabla-ej th, .m7-tabla-ej td { text-align: center; }
+.m7-tabla-ej tbody th { text-align: left; font-weight: 500; }
+
+/* ---------- La mesa de mezclas (mz-) ---------- */
+.mesa-mz .banco-cabeza { justify-content: space-between; }
+.mz-retos .segmento { min-width: 36px; justify-content: center; padding: 0 10px; }
+.mz-mensaje:empty, .mz-botones:empty { display: none; }
+.banco-pie .mz-mensaje { margin-bottom: 10px; }
+.banco-pie .mz-mensaje:last-child { margin-bottom: 0; }
+.mesa-mz .mensaje .mt { white-space: normal; flex-wrap: wrap; }
+.mesa-mz .banco-pie:has(> .mz-mensaje:empty + .mz-botones:empty) { display: none; }
+
+.mz-mesa { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; padding: 16px 18px 0; align-items: start; }
+.mz-escena { border: 1px solid var(--borde); border-radius: var(--radio); background: var(--superficie); overflow: hidden; }
+.mz-svg { max-height: 360px; }
+.mz-lado { display: grid; gap: 12px; align-content: start; min-width: 0; }
+.mz-instrumentos { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.mz-instrumentos .rp-instrumento { padding: 8px 10px; min-width: 110px; }
+.mz-instrumentos .rp-instrumento b { font-size: 1.2rem; }
+.mz-tabla { font-size: 0.9rem; }
+.mz-tabla th, .mz-tabla td { text-align: right; white-space: nowrap; padding: 6px 10px; }
+.mz-tabla thead th { font-size: 0.82rem; font-weight: 600; }
+.mz-tabla tbody th { text-align: left; font-weight: 500; color: var(--texto-2); }
+.mz-tabla td { font-family: var(--f-mono); }
+.mz-tapada { color: var(--primario); font-weight: 600; }
+.mz-tabla-sol p { margin: 0 0 6px; font-size: 0.86rem; }
+.mz-tabla-sol .tabla { font-size: 0.86rem; }
+.mz-tabla-sol .tabla { width: auto; }
+.mz-tabla-sol th, .mz-tabla-sol td { text-align: center; padding: 5px 12px; }
+.mz-tabla-sol:empty { display: none; }
+.mz-leyenda { margin: 0; font-size: 0.82rem; }
+.mz-ley-soluto { color: var(--ambar); font-weight: 600; }
+.mz-ley-mol { color: var(--violeta); font-weight: 600; }
+
+.mz-panel { padding: 14px 18px 0; }
+.mz-panel:empty { display: none; }
+.mz-panel .mf-pregunta, .mz-panel .mo-calculo { margin: 0; }
+.mz-pregunta { display: grid; gap: 10px; }
+.mz-pregunta p { margin: 0; }
+.mz-pregunta .fila-botones .btn { white-space: normal; text-align: left; height: auto; min-height: 32px; padding-block: 6px; }
+.mz-pregunta .btn.mz-elegida:disabled { opacity: 1; border-color: var(--primario); background: var(--primario-suave); color: var(--primario); }
+.mz-calculo { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
+.mz-calculo label { flex-basis: 100%; font-size: 1rem; display: block; }
+.mz-calculo .campo { width: 100px; }
+@media (max-width: 860px) {
+  .mz-mesa { grid-template-columns: minmax(0, 1fr); padding: 12px 12px 0; }
+  .mz-panel { padding: 12px 12px 0; }
+}
+
+/* ---------- Diapositivas de la clase 8 ---------- */
+.m7-d-fig svg { max-height: 22cqw; }
+.m7-d-ancha svg { max-height: 12cqw; }
+.m7-d-curva svg { max-height: 22cqw; }
+.m7-graf .m5-g-num, .m7-graf .m7-g-rot { font-size: 14px; }
+.m7-graf .m5-g-rot { font-size: 13px; }
+.m7-d-paquetes { justify-items: start; }
+.m7-d-paquetes svg { max-height: 6cqw; width: auto; }
+.m7-d-situacion { font-size: 1.05em; max-width: 46em; }
+.m7-d-tabla { width: auto; }
+.m7-d-tabla tbody th { text-align: left; white-space: nowrap; }
+.m7-d-grafica { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 2cqw; }
+.m7-d-grafica > div { gap: 0.5em; }
+@media (max-width: 640px) {
+  .m7-d-fig svg, .m7-d-ancha svg, .m7-d-curva svg { max-height: none; }
+  .m7-d-paquetes svg { max-height: none; width: 100%; }
+  .m7-d-grafica { grid-template-columns: minmax(0, 1fr); }
+}

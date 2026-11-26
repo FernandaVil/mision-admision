@@ -174,7 +174,8 @@
     llave: '<path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4"/><path d="m21 2-9.6 9.6"/><circle cx="7.5" cy="15.5" r="5.5"/>',
     fuerzas: '<rect x="9" y="9" width="6" height="6" rx="1"/><path d="M12 9V2M9.5 4.5 12 2l2.5 2.5M12 15v7M9.5 19.5 12 22l2.5-2.5M15 12h7M19.5 9.5 22 12l-2.5 2.5"/>',
     rampa: '<path d="M3 20h18L3 7z"/><path d="M8 20a5 5 0 0 0-1-3"/>',
-    torre: '<path d="M2 21h20M4 21V4h4v17"/><path d="M8 5c5 0 9 4 11 12"/><path d="m16.5 15.5 2.5 2 1.5-3"/>'
+    torre: '<path d="M2 21h20M4 21V4h4v17"/><path d="M8 5c5 0 9 4 11 12"/><path d="m16.5 15.5 2.5 2 1.5-3"/>',
+    matraz: '<path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/>'
   };
   MA.icono = function (nombre, clase = '') {
     if (nombre === 'avion') {
