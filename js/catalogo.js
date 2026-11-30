@@ -96,13 +96,13 @@
     {
       id: 'm8', num: '08',
       titulo: 'Estequiometría II: la reacción química',
-      resumen: 'Leer una ecuación química, balancearla, las proporciones entre lo que reacciona y lo que se produce, y el reactivo límite, con preguntas como las del ICFES.',
-      disponible: false,
+      resumen: 'Leer una ecuación química, balancearla, las proporciones entre lo que reacciona y lo que se produce, y el reactivo límite, con una mesa de reacciones y preguntas como las del ICFES.',
+      disponible: true,
       temario: [
         'Leer una ecuación: reactivos, productos, y el número de adelante frente al de abajo',
         'La masa se conserva: balancear por tanteo',
         'Proporciones entre moles: la receta de la reacción',
-        'El reactivo límite: el que se acaba primero'
+        'El reactivo límite: el que se acaba primero, también con gramos'
       ]
     },
     {
