@@ -53,7 +53,8 @@
       torre: cuenta('m6.torre.', C.RETOS_TORRE.map(x => x.id)),
       practica: cuenta('m6.prac.', C.EJERCICIOS.map(x => x.id))
     };
-    const todos = SECCIONES.map(s => res[s.id]);
+    // Las diapositivas no entran en el porcentaje: se completa con las herramientas y la práctica
+    const todos = SECCIONES.filter(s => s.id !== 'ideas').map(s => res[s.id]);
     res.hechos = todos.reduce((s, x) => s + x[0], 0);
     res.total = todos.reduce((s, x) => s + x[1], 0);
     res.pct = res.total ? res.hechos / res.total : 0;

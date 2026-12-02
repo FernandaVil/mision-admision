@@ -45,8 +45,8 @@
       radar: cuenta('m2.radar.', C.RADAR.map(x => x.id)),
       rondas: cuenta('m2.rondas.', C.RONDAS.map(h => h.id))
     };
-    // Las rondas no entran en el porcentaje: un módulo terminado sigue terminado
-    const todos = SECCIONES.filter(s => s.id !== 'rondas').map(s => res[s.id]);
+    // Ni las rondas ni las diapositivas entran en el porcentaje: un módulo terminado sigue terminado
+    const todos = SECCIONES.filter(s => s.id !== 'rondas' && s.id !== 'ideas').map(s => res[s.id]);
     res.hechos = todos.reduce((s, x) => s + x[0], 0);
     res.total = todos.reduce((s, x) => s + x[1], 0);
     res.pct = res.total ? res.hechos / res.total : 0;

@@ -13,7 +13,7 @@ Plataforma de estudio para preparar el examen de admisión a Ingeniería Aeroná
 - **Módulo 6 · física mecánica III: caída libre y tiro** (disponible): lo que pasa cuando solo actúa el peso. Una torre de lanzamiento para lanzar hacia arriba, soltar desde lo alto y lanzar de lado, con una huella en cada segundo, la flecha del peso, la de la velocidad y la gráfica de velocidad; el tiro parabólico con cada eje por su lado, y una práctica de 15 ejercicios.
 - **Módulo 7 · estequiometría I: soluciones y el mol** (disponible): sustancias puras y mezclas, la concentración de una solución (% m/m y % v/v), qué pasa al servirla o al diluirla, la solubilidad con tablas y gráficas, y el mol como una forma de contar pesando. Trae una mesa de mezclas, con un vaso que se tiñe según la concentración y una balanza para contar moles, y una práctica de 15 ejercicios.
 - **Módulo 8 · estequiometría II: la reacción química** (disponible): cómo se lee una ecuación química (reactivos, productos, y el número de adelante frente al de abajo), por qué la masa se conserva, cómo se balancea por tanteo, la receta de la reacción en moles y qué reactivo se acaba primero, también con gramos. Trae una mesa de reacciones, con las moléculas dibujadas átomo por átomo, el conteo de cada lado y las recetas antes y después de reaccionar, y una práctica de 15 ejercicios.
-- **Módulo 9** (en preparación): pH y simulacro final.
+- **Módulo 9 · química III: el pH y los estados de la materia** (disponible): la escala del pH (ácido, neutro y básico, cosas de la casa e indicadores), el pH y las potencias de 10 (cada punto es 10 veces, y la tecla log), qué pasa al diluir y al neutralizar, las bases y la regla del 14, y los estados de la materia: las partículas, los cambios de estado, la curva de calentamiento y por qué en la altura el agua hierve antes. Trae una mesa de pH, con vasos que se tiñen según el pH y una escala de 0 a 14, una curva de calentamiento que se dibuja sola con las partículas al lado, una práctica de 15 ejercicios y un repaso de toda la química en una tarjeta.
 - **Inglés** (práctica por cuenta propia): cuatro quizzes de 10 preguntas (tiempos verbales, vocabulario y preposiciones, lectura y uno mixto), con una ficha de repaso. Cada respuesta equivocada explica por qué no.
 
 ## Cómo abrirla
@@ -21,13 +21,13 @@ Plataforma de estudio para preparar el examen de admisión a Ingeniería Aeroná
 - **En línea:** con el enlace de GitHub Pages.
 - **Sin internet:** doble clic en `index.html`. Solo las tipografías, los simuladores de PhET (módulos 1 y 5) y la calculadora de GeoGebra del módulo 3 necesitan conexión.
 
-El avance se guarda en el navegador de cada dispositivo.
+El avance se guarda en el navegador de cada dispositivo. El porcentaje de cada módulo cuenta las herramientas y la práctica: para completarlo no hace falta pasar por las diapositivas.
 
 ## Estructura
 
 ```
 index.html            página principal
-css/                  estilos (base, layout, componentes, módulos 1 a 8, clase, rondas e inglés)
+css/                  estilos (base, layout, componentes, módulos 1 a 9, clase, rondas e inglés)
 js/nucleo.js          utilidades compartidas
 js/catalogo.js        los 9 módulos y el inglés
 js/rondas.js          motor de las rondas de práctica
@@ -39,6 +39,7 @@ js/m5/                módulo 5: contenido y dibujos, diapositivas, mesa de fuer
 js/m6/                módulo 6: contenido y dibujos, diapositivas y la torre de lanzamiento
 js/m7/                módulo 7: contenido y dibujos, diapositivas y la mesa de mezclas
 js/m8/                módulo 8: contenido y dibujos, diapositivas y la mesa de reacciones
+js/m9/                módulo 9: contenido y dibujos, diapositivas, y las mesas de pH y de la curva de calentamiento
 js/ingles/            inglés: los cuatro quizzes para practicar por cuenta propia
 js/asistente.js       centro de comando IA
 js/plataforma.js      rutas, navegación y tema

@@ -196,8 +196,8 @@
       </li>`;
   }
 
-  // Guías disponibles (las de las clases 2 a 9 solo existen si se cargó su archivo)
-  const guias = () => [GUIA, MA.GuiaClase2, MA.GuiaClase3, MA.GuiaClase4, MA.GuiaClase6, MA.GuiaClase7, MA.GuiaClase8, MA.GuiaClase9].filter(Boolean);
+  // Guías disponibles (las de las clases 2 a 10 solo existen si se cargó su archivo)
+  const guias = () => [GUIA, MA.GuiaClase2, MA.GuiaClase3, MA.GuiaClase4, MA.GuiaClase6, MA.GuiaClase7, MA.GuiaClase8, MA.GuiaClase9, MA.GuiaClase10].filter(Boolean);
 
   // Lo que el tutor estudia antes de la clase, cuando el tema no lo recuerda (desde la clase 8, química)
   function estudioHtml(e) {

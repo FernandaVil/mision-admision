@@ -1,0 +1,112 @@
+/* =====================================================================
+   Módulo 9 · dibujos del pH y de los estados de la materia (m9-), las
+   mesas del módulo (lb-: la mesa de pH y la curva de calentamiento) y
+   diapositivas de la clase 10. Reutiliza los dibujos del módulo 5
+   (m5-fig, m5-flecha, m5-graf, m5-cuerpo), el vaso y la caja del
+   módulo 7 (m7-), las fórmulas del módulo 8 (m8-f, m8-ec), la mesa de
+   mezclas (mz-) y las piezas de siempre (banco, bitácora, mensajes,
+   pregunta para predecir, recuadro de cálculo).
+   Colores: ámbar es ácido y azul es básico, más intensos cuanto más
+   lejos de 7; el gris del medio es el neutro. En la curva, la línea es
+   la sustancia y las guías punteadas, sus tramos planos.
+   ===================================================================== */
+.m9-seccion > .banco { margin: 8px 0 18px; }
+.m9-pal { font-family: var(--f-texto); font-style: normal; color: inherit; }
+.m9-ion { font-family: var(--f-texto); font-style: normal; white-space: nowrap; }
+.m9-ion sup { font-size: 0.7em; line-height: 0; }
+.m9-tabla-ej { width: auto; }
+.m9-tabla-ej th, .m9-tabla-ej td { text-align: center; white-space: nowrap; }
+.m9-tabla-ej tbody th { text-align: left; font-weight: 500; }
+
+/* ---------- El repaso de toda la química ---------- */
+.m9-repaso { margin-top: 18px; padding: 0; }
+.m9-repaso > summary { display: flex; align-items: center; gap: 10px; padding: 14px 18px; cursor: pointer; font-weight: 600; list-style: none; }
+.m9-repaso > summary::-webkit-details-marker { display: none; }
+.m9-repaso > summary svg { width: 18px; height: 18px; color: var(--primario); flex: none; }
+.m9-repaso > summary .chev { transition: transform 0.2s ease; color: var(--texto-3); }
+.m9-repaso[open] > summary .chev { transform: rotate(90deg); }
+.m9-repaso-grilla { margin: 0; padding: 0 18px 18px; }
+
+/* ---------- Dibujos ---------- */
+.m9-fig { display: block; width: 100%; height: auto; }
+.m9-cable { stroke: var(--texto-2); stroke-width: 2; }
+.m9-st-a { stop-color: var(--ambar); }
+.m9-st-n { stop-color: var(--superficie-3); }
+.m9-st-b { stop-color: var(--primario); }
+.m9-barra { stroke: var(--borde-fuerte); stroke-width: 1; }
+.m9-e-raya { fill: none; stroke: var(--texto-3); stroke-width: 1.25; }
+.m9-e-siete-raya { fill: none; stroke: var(--texto); stroke-width: 2; }
+.m9-e-num { fill: var(--texto-2); font-family: var(--f-mono); font-size: 13px; }
+.m9-e-siete { fill: var(--texto); font-weight: 600; }
+.m9-e-zona { fill: var(--texto); font-family: var(--f-texto); font-size: 15px; font-weight: 600; }
+.m9-e-marca circle { fill: var(--superficie); stroke: var(--texto); stroke-width: 1.75; }
+.m9-e-marca text { fill: var(--texto); font-family: var(--f-texto); font-size: 14px; }
+.m9-e-guia { fill: none; stroke: var(--texto-3); stroke-width: 1; stroke-dasharray: 3 3; }
+.m9-e-cursor path { fill: var(--texto); }
+.m9-e-cursor text { fill: var(--texto); font-family: var(--f-mono); font-size: 13px; font-weight: 600; }
+.m9-tinte-a { fill: var(--ambar); }
+.m9-tinte-b { fill: var(--primario); }
+.m9-part { fill: var(--primario-suave); stroke: var(--primario); stroke-width: 1.5; }
+
+.m9-c-caja { fill: var(--superficie-2); stroke: var(--borde-fuerte); stroke-width: 1.5; }
+.m9-c-estado { fill: var(--texto); font-family: var(--f-texto); font-size: 16px; font-weight: 600; }
+.m9-c-arco { fill: none; stroke: var(--texto-2); stroke-width: 1.75; }
+.m9-c-punta { fill: var(--texto-2); }
+.m9-c-nombre { fill: var(--primario); font-family: var(--f-texto); font-size: 14px; font-weight: 600; paint-order: stroke; stroke: var(--superficie); stroke-width: 4px; }
+.m9-c-lado { fill: var(--texto-3); font-family: var(--f-mono); font-size: 12px; }
+
+.m9-g-cero { fill: none; stroke: var(--texto-3); stroke-width: 1; }
+.m9-g-plano { fill: none; stroke: var(--ambar); stroke-width: 1.25; stroke-dasharray: 5 4; }
+.m9-g-etq-fondo { fill: var(--ambar-suave); stroke: var(--ambar-borde); stroke-width: 1; }
+.m9-g-etq { fill: var(--ambar); font-family: var(--f-mono); font-size: 11.5px; font-weight: 600; }
+.m9-curva { fill: none; stroke: var(--primario); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.m9-curva-2 { stroke: var(--ambar); stroke-dasharray: 8 5; }
+.m9-curva-3 { stroke: var(--violeta); stroke-dasharray: 2 5; }
+.m9-g-nombre { fill: var(--primario); font-family: var(--f-mono); font-size: 12px; font-weight: 600; paint-order: stroke; stroke: var(--superficie); stroke-width: 4px; }
+.m9-g-nombre-2 { fill: var(--ambar); }
+.m9-g-nombre-3 { fill: var(--violeta); }
+.m9-g-punto { fill: var(--primario); stroke: var(--superficie); stroke-width: 2; }
+.m9-g-tramo { fill: var(--texto-2); font-family: var(--f-texto); font-size: 12.5px; paint-order: stroke; stroke: var(--superficie); stroke-width: 4px; }
+
+/* ---------- Las mesas del módulo (lb-) ---------- */
+.mesa-lb .lb-escena { display: grid; gap: 4px; padding-bottom: 6px; }
+.lb-svg { max-height: 260px; }
+.lb-escala { padding: 0 6px; }
+.lb-escala svg { max-height: 120px; }
+.mesa-lb .m9-graf { max-height: 360px; }
+.lb-datos td { font-family: var(--f-mono); }
+.lb-datos td .mt { font-family: var(--f-mono); }
+.lb-caja { display: grid; grid-template-columns: minmax(0, 170px) minmax(0, 1fr); gap: 12px; align-items: center; }
+.lb-caja svg { max-height: 160px; }
+.lb-instrumentos { flex-direction: column; margin: 0; }
+.lb-tabla:empty, .lb-tablero:empty { display: none; }
+.lb-tabla-info .tabla { width: auto; }
+.lb-tabla-info th, .lb-tabla-info td { text-align: left; padding: 5px 8px; }
+.lb-ley-a { color: var(--ambar); font-weight: 600; }
+.lb-ley-b { color: var(--primario); font-weight: 600; }
+
+/* ---------- Diapositivas de la clase 10 ---------- */
+.m9-d-fig svg { max-height: 22cqw; }
+.m9-d-alta svg { max-height: 21cqw; }
+.m9-d-escala svg { max-height: 14cqw; }
+.m9-d-estados svg { max-height: 14cqw; }
+.m9-d-cambios svg { max-height: 19cqw; }
+.m9-d-curva .m9-d-fig svg { max-height: 24cqw; }
+.m9-d-vasos svg { max-height: 17cqw; }
+.m9-d-curva .m5-g-num, .m9-d-curva .m9-g-tramo { font-size: 14px; }
+.m9-d-figtexto { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+.m9-d-figtexto p, .m9-d-preguntas p { margin: 0; }
+.m9-d-preguntas { align-items: start; }
+.m9-d-tres { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2cqw; }
+.m9-d-tarjetas .d-tarjeta { font-size: 0.98em; }
+.m9-d-ec { font-size: 1.2em; margin: 0; }
+.m9-d-tabla { width: auto; }
+.m9-d-tabla tbody th { text-align: left; white-space: nowrap; }
+.m9-d-potencias td { text-align: center; font-family: var(--f-mono); }
+.m9-d-regla { font-size: 1.4em; margin: 0.2em 0; }
+.m9-teclas { font-family: var(--f-mono); background: var(--superficie-2); border: 1px solid var(--borde); border-radius: var(--radio-chico); padding: 0.1em 0.45em; white-space: nowrap; }
+@media (max-width: 640px) {
+  .m9-d-fig svg, .m9-d-alta svg, .m9-d-escala svg, .m9-d-estados svg, .m9-d-cambios svg, .m9-d-curva .m9-d-fig svg { max-height: none; }
+  .lb-caja { grid-template-columns: minmax(0, 1fr); }
+  .m9-d-tres { grid-template-columns: minmax(0, 1fr); }
+}

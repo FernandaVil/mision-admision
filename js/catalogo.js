@@ -107,14 +107,14 @@
     },
     {
       id: 'm9', num: '09',
-      titulo: 'pH y simulacro final',
-      resumen: 'Escala de acidez y un simulacro cronometrado tipo examen.',
-      disponible: false,
+      titulo: 'Química III: el pH y los estados de la materia',
+      resumen: 'Qué tan ácida o básica es una sustancia, el pH y las potencias de 10, diluir y neutralizar, y los estados de la materia con la curva de calentamiento, con una mesa de pH y preguntas como las del ICFES.',
+      disponible: true,
       temario: [
-        'Qué mide el pH y la escala de 0 a 14',
-        'Ácido, neutro y básico: sustancias de la casa, y qué pasa al diluir',
-        'El pH y las potencias de 10',
-        'Simulacro final con tiempo y retroalimentación'
+        'La escala de 0 a 14: ácido, neutro y básico, cosas de la casa e indicadores',
+        'El pH y las potencias de 10: cada punto es 10 veces, y la tecla log',
+        'Diluir, las bases (pH + pOH = 14) y neutralizar',
+        'Los estados de la materia: partículas, cambios de estado, la curva de calentamiento y la presión'
       ]
     },
     {

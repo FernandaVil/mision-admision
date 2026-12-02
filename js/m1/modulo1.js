@@ -31,7 +31,8 @@
     const practica = cuenta('m1.prac.', C.EJERCICIOS.map(x => x.id));
     // Las rondas (habilidades dominadas) no entran en el porcentaje: un módulo terminado sigue terminado
     const rondas = cuenta('m1.rondas.', C.RONDAS.map(h => h.id));
-    const todos = [ideas, despejes, conversion, practica];
+    // Las diapositivas tampoco: el módulo se completa con las herramientas y la práctica
+    const todos = [despejes, conversion, practica];
     const hechos = todos.reduce((s, x) => s + x[0], 0), total = todos.reduce((s, x) => s + x[1], 0);
     return { ideas, despejes, conversion, practica, rondas, hechos, total, pct: total ? hechos / total : 0 };
   }
